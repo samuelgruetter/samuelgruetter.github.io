@@ -16,7 +16,7 @@ title: Samuel Gruetter
 </div>
 
 <div class="rightbox">
-  <b>Email:</b> firstname dot lastname at inf dot ethz dot ch<br/>
+  <b>Email:</b> mail at samuelgruetter dot net<br/>
 </div>
 
 <div class="rightbox">
